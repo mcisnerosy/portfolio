@@ -15,6 +15,7 @@ const technicalSkills = [
   "FastAPI",
   "Supabase",
   "scikit-learn",
+  "Plotly",
   "Claude API",
   "GitHub Copilot",
   "Git",

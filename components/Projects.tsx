@@ -14,6 +14,12 @@ export default function Projects() {
         <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project) => {
             const isInternal = project.link?.startsWith("/");
+            const badge =
+              ("badge" in project && project.badge) ||
+              (project.caseStudy ? "Case Study" : null);
+            const linkLabel =
+              ("linkLabel" in project && project.linkLabel) ||
+              (project.caseStudy ? "Read Case Study →" : "View Project →");
             return (
               <div key={project.id} className="card flex flex-col justify-between">
                 <div>
@@ -24,7 +30,7 @@ export default function Projects() {
                     >
                       {project.title}
                     </h3>
-                    {project.caseStudy && (
+                    {badge && (
                       <span
                         className="text-xs font-semibold px-2 py-0.5 rounded flex-shrink-0"
                         style={{
@@ -33,7 +39,7 @@ export default function Projects() {
                           border: "1px solid var(--gold)",
                         }}
                       >
-                        Case Study
+                        {badge}
                       </span>
                     )}
                   </div>
@@ -56,7 +62,7 @@ export default function Projects() {
                       className="text-sm font-semibold"
                       style={{ color: "var(--gold)" }}
                     >
-                      {project.caseStudy ? "Read Case Study →" : "View Project →"}
+                      {linkLabel}
                     </a>
                   ) : (
                     <span className="text-sm text-gray-400">
