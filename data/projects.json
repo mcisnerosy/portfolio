@@ -24,6 +24,16 @@
     "status": "Live tool covering all 134 FBS programs"
   },
   {
+    "id": 5,
+    "title": "NFL Expected Points Model",
+    "description": "A from-scratch Expected Points model built on three seasons of NFL play-by-play data. Derived the next-score outcome variable directly from raw data, trained and compared logistic regression and XGBoost classifiers, and applied the model to a fourth down go, punt, or kick decision tool. Includes a documented limitation found during validation and what would fix it.",
+    "tech": ["Python", "XGBoost", "scikit-learn", "pandas", "nfl_data_py"],
+    "link": "/projects/nfl-ep-model",
+    "github": "https://github.com/mcisnerosy/nfl-ep-model",
+    "caseStudy": true,
+    "status": "XGBoost log-loss 0.898 vs. logistic regression 0.924"
+  },
+  {
     "id": 2,
     "title": "Housing Prices Data Analysis",
     "description": "Data engineering and analysis of 50,000+ housing records using Pandas, including automated data-cleaning pipelines. Published findings as an interactive HTML dashboard on GitHub. End-to-end workflow from raw data to insight.",
