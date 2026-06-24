@@ -29,7 +29,7 @@ export default function Activities() {
             >
               <p
                 className="text-xs font-bold uppercase tracking-widest mb-1"
-                style={{ color: "var(--gold)" }}
+                style={{ color: "var(--gold-text)" }}
               >
                 {activity.period}
               </p>

@@ -1,4 +1,4 @@
-# Marcos Cisneros — Portfolio
+# Marcos Cisneros Portfolio
 
 Personal portfolio site for Marcos Cisneros, junior Computer Engineering student at Notre Dame (Class of 2027), data scientist, and Notre Dame Football Recruiting Intern. Built to showcase projects, experience, and case studies at the intersection of sports analytics and software engineering.
 
@@ -23,7 +23,7 @@ npm run dev
 ```
 app/
   page.tsx                          # Home page (all main sections)
-  projects/recruiting-model/        # Case study — recruiting model
+  projects/recruiting-model/        # Case study, recruiting model
 components/
   Nav.tsx                           # Fixed top nav
   Hero.tsx                          # Landing section
@@ -45,12 +45,12 @@ public/
 
 ## Updating Content
 
-**Add or edit a project** — update `data/projects.json`:
+**Add or edit a project**, update `data/projects.json`:
 - `link`: internal path (`/projects/...`) or external URL, or `null` for status text
 - `github`: GitHub repo URL (shown as a secondary link on the card)
 - `demo`: live demo URL (shown alongside the primary link)
 - `caseStudy`: `true` to show the "Case Study" badge
 
-**Add or edit experience** — update `data/experience.json`. Entries render top-to-bottom, so keep the most recent first.
+**Add or edit experience**, update `data/experience.json`. Entries render top-to-bottom, so keep the most recent first.
 
-**Add a new case study page** — create `app/projects/<slug>/page.tsx`. Follow the recruiting model page as a template.
+**Add a new case study page**, create `app/projects/<slug>/page.tsx`. Follow the recruiting model page as a template.

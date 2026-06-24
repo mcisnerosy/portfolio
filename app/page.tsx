@@ -21,8 +21,8 @@ export default function Home() {
         <Connect />
       </main>
       <footer
-        className="text-center py-6 text-xs text-gray-400"
-        style={{ backgroundColor: "var(--navy)", color: "rgba(255,255,255,0.3)" }}
+        className="text-center py-6 text-xs"
+        style={{ backgroundColor: "var(--navy)", color: "rgba(255,255,255,0.5)" }}
       >
         © {new Date().getFullYear()} Marcos Cisneros · Notre Dame &apos;27
       </footer>

@@ -35,7 +35,7 @@ export default function Projects() {
                         className="text-xs font-semibold px-2 py-0.5 rounded flex-shrink-0"
                         style={{
                           backgroundColor: "rgba(174,145,66,0.12)",
-                          color: "var(--gold)",
+                          color: "var(--gold-text)",
                           border: "1px solid var(--gold)",
                         }}
                       >
@@ -60,12 +60,12 @@ export default function Projects() {
                       href={project.link}
                       {...(!isInternal && { target: "_blank", rel: "noopener noreferrer" })}
                       className="text-sm font-semibold"
-                      style={{ color: "var(--gold)" }}
+                      style={{ color: "var(--gold-text)" }}
                     >
                       {linkLabel}
                     </a>
                   ) : (
-                    <span className="text-sm text-gray-400">
+                    <span className="text-sm text-gray-500">
                       {project.status ?? "Link coming soon"}
                     </span>
                   )}
@@ -74,7 +74,7 @@ export default function Projects() {
                       href={project.demo as string}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-semibold text-gray-400 hover:text-gray-600 transition-colors"
+                      className="text-sm font-semibold text-gray-500 hover:text-gray-600 transition-colors"
                     >
                       Live Demo
                     </a>
@@ -84,7 +84,7 @@ export default function Projects() {
                       href={project.github as string}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-semibold text-gray-400 hover:text-gray-600 transition-colors"
+                      className="text-sm font-semibold text-gray-500 hover:text-gray-600 transition-colors"
                     >
                       GitHub
                     </a>

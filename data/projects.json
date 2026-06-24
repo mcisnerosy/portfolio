@@ -8,7 +8,7 @@
     "github": "https://github.com/mcisnerosy/recruiting-class-analyzer",
     "demo": "https://recruiting-class-analyzer-lkeemy72oemz9iusy36uax.streamlit.app/",
     "caseStudy": true,
-    "status": "AUC 0.70, 64.2% accuracy — validated against Vegas spreads"
+    "status": "AUC 0.70, 64.2% accuracy, validated against Vegas spreads"
   },
   {
     "id": 4,

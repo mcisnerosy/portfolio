@@ -23,12 +23,12 @@ export default function Experience() {
                     </h3>
                     <p
                       className="font-semibold text-sm"
-                      style={{ color: "var(--gold)" }}
+                      style={{ color: "var(--gold-text)" }}
                     >
                       {item.org}
                     </p>
                   </div>
-                  <span className="text-sm text-gray-400 font-medium">
+                  <span className="text-sm text-gray-500 font-medium">
                     {item.period}
                   </span>
                 </div>
@@ -38,7 +38,7 @@ export default function Experience() {
                       key={i}
                       className="text-gray-600 text-sm leading-relaxed flex gap-2"
                     >
-                      <span style={{ color: "var(--gold)" }} className="mt-1 flex-shrink-0">
+                      <span style={{ color: "var(--gold-text)" }} className="mt-1 flex-shrink-0">
                         ›
                       </span>
                       {b}

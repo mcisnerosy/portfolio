@@ -4,6 +4,8 @@
   --navy: #0C2340;
   --gold: #AE9142;
   --gold-light: #C9A84C;
+  /* darker gold for text on white/light backgrounds, needed to clear WCAG AA 4.5:1 */
+  --gold-text: #886F33;
 }
 
 html {
@@ -55,7 +57,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 0.5rem;
 }
 

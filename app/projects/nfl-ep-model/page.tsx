@@ -18,7 +18,7 @@ function PhaseBadge({ label }: { label: string }) {
       className="text-xs font-bold uppercase tracking-widest px-2 py-1 rounded"
       style={{
         backgroundColor: "rgba(174,145,66,0.12)",
-        color: "var(--gold)",
+        color: "var(--gold-text)",
         border: "1px solid var(--gold)",
       }}
     >
@@ -38,7 +38,7 @@ function StatCallout({
 }) {
   return (
     <div className="border-l-4 pl-4" style={{ borderColor: "var(--gold)" }}>
-      <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-0.5">
+      <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-0.5">
         {label}
       </p>
       <p className="text-2xl font-extrabold" style={{ color: "var(--navy)" }}>
@@ -63,7 +63,7 @@ export default function NflEpModelPage() {
             <a
               href="/#projects"
               className="text-sm font-semibold uppercase tracking-wider transition-colors"
-              style={{ color: "rgba(255,255,255,0.45)" }}
+              style={{ color: "rgba(255,255,255,0.55)" }}
             >
               ← Back to Projects
             </a>
@@ -336,7 +336,7 @@ export default function NflEpModelPage() {
                 alt="EP by field position for a 1st and 10, tied game, second quarter situation, showing a nearly flat line around 4.7 to 5.0 expected points across the entire field"
                 className="w-full rounded-md border border-gray-200"
               />
-              <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
+              <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
                 Figure 1: EP by field position, 1st and 10, tied, 2nd quarter. The model holds near 4.7 to 5.0 points everywhere on the field.
               </figcaption>
             </figure>
@@ -366,7 +366,7 @@ export default function NflEpModelPage() {
                 alt="Side by side comparison of EP by field position and down for the from-scratch model, which is flat around 5 points across all downs, against nflfastR, which slopes from about 6 points near the opponent end zone down to near zero in own territory"
                 className="w-full rounded-md border border-gray-200"
               />
-              <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
+              <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
                 Figure 2: Our model versus nflfastR, EP by field position and down. nflfastR&apos;s drive-aware features produce the slope ours is missing.
               </figcaption>
             </figure>
@@ -421,7 +421,7 @@ export default function NflEpModelPage() {
                     alt="Calibration curves for six outcome classes comparing logistic regression and XGBoost against a perfectly calibrated diagonal, with off_fg tracking closely and off_td showing overconfidence"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
                     Figure 3: Calibration curves on the 2023 validation set. off_fg tracks the diagonal well; off_td runs overconfident.
                   </figcaption>
                 </figure>
@@ -460,7 +460,7 @@ export default function NflEpModelPage() {
                     alt="Fourth down breakeven chart showing EP of going for it minus EP of punting by yard line, with separate lines for each distance to go, all comfortably above the breakeven line"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
                     Figure 4: EP(go) minus EP(punt) by yard line and distance. The go-for-it and field goal columns are reliable; punt comparisons are not.
                   </figcaption>
                 </figure>
@@ -513,7 +513,7 @@ export default function NflEpModelPage() {
                       ))}
                     </tbody>
                   </table>
-                  <p className="text-xs text-gray-400 mt-3 italic">
+                  <p className="text-xs text-gray-500 mt-3 italic">
                     Tied game, 1800 seconds remaining in the half. Punt column
                     shown for completeness but not reliable, see above.
                   </p>
@@ -618,7 +618,7 @@ export default function NflEpModelPage() {
         className="text-center py-6 text-xs"
         style={{
           backgroundColor: "var(--navy)",
-          color: "rgba(255,255,255,0.3)",
+          color: "rgba(255,255,255,0.5)",
         }}
       >
         © {new Date().getFullYear()} Marcos Cisneros · Notre Dame &apos;27

@@ -55,7 +55,7 @@ export default function About() {
               {
                 label: "Current Role",
                 value: "Notre Dame Football Recruiting Intern",
-                sub: "Film Evaluation and Recruiting Operations, Fall 2023–Present",
+                sub: "Recruiting Operations, Fall 2023–Present",
               },
               {
                 label: "From",
@@ -68,7 +68,7 @@ export default function About() {
                 className="border-l-4 pl-4"
                 style={{ borderColor: "var(--gold)" }}
               >
-                <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-0.5">
+                <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-0.5">
                   {item.label}
                 </p>
                 <p

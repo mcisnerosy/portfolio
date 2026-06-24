@@ -2,37 +2,37 @@ import Nav from "@/components/Nav";
 
 const results = [
   {
-    model: "Season Win % — All FBS",
+    model: "Season Win %, All FBS",
     features: "Recruiting rank + lags",
     metric: "R²",
     score: "0.03",
   },
   {
-    model: "Season Win % — Power 4",
+    model: "Season Win %, Power 4",
     features: "Recruiting rank + lags",
     metric: "R²",
     score: "0.18",
   },
   {
-    model: "Game Outcome — Recruiting only",
+    model: "Game Outcome, Recruiting only",
     features: "4yr avg rank differential",
     metric: "AUC-ROC",
     score: "0.69",
   },
   {
-    model: "Game Outcome — Full model",
+    model: "Game Outcome, Full model",
     features: "Recruiting + returning production",
     metric: "AUC-ROC",
     score: "0.70",
   },
   {
-    model: "Vegas Benchmark — Model",
+    model: "Vegas Benchmark, Model",
     features: "2021–2023 test set",
     metric: "Accuracy",
     score: "64.1%",
   },
   {
-    model: "Vegas Benchmark — Vegas",
+    model: "Vegas Benchmark, Vegas",
     features: "2021–2023 test set",
     metric: "Accuracy",
     score: "71.0%",
@@ -51,7 +51,7 @@ function MilestoneBadge({ label }: { label: string }) {
       className="text-xs font-bold uppercase tracking-widest px-2 py-1 rounded"
       style={{
         backgroundColor: "rgba(174,145,66,0.12)",
-        color: "var(--gold)",
+        color: "var(--gold-text)",
         border: "1px solid var(--gold)",
       }}
     >
@@ -71,7 +71,7 @@ function StatCallout({
 }) {
   return (
     <div className="border-l-4 pl-4" style={{ borderColor: "var(--gold)" }}>
-      <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-0.5">
+      <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-0.5">
         {label}
       </p>
       <p className="text-2xl font-extrabold" style={{ color: "var(--navy)" }}>
@@ -96,7 +96,7 @@ export default function RecruitingModelPage() {
             <a
               href="/#projects"
               className="text-sm font-semibold uppercase tracking-wider transition-colors"
-              style={{ color: "rgba(255,255,255,0.45)" }}
+              style={{ color: "rgba(255,255,255,0.55)" }}
             >
               ← Back to Projects
             </a>
@@ -285,8 +285,9 @@ export default function RecruitingModelPage() {
                     outcomes. In terms of football matchups, it tells you how
                     often the model correctly assigns a higher probability to the
                     actual winner. A coin flip sits at 0.50. Vegas sportsbooks
-                    operate around 0.70 to 0.72. Getting to 0.69 with recruiting
-                    rank as the only signal is a significant result.
+                    are commonly estimated to operate around 0.70 to 0.72.
+                    Getting to 0.69 with recruiting rank as the only signal is
+                    a significant result.
                   </p>
                 </div>
                 <div className="mt-6 flex gap-8">
@@ -374,7 +375,7 @@ export default function RecruitingModelPage() {
                 alt="ROC Curve comparison between recruiting-only and recruiting + returning production models (left). Home win rate by returning production differential (right)."
                 className="w-full rounded-md border border-gray-200"
               />
-              <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
+              <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
                 Figure 1: ROC Curve comparison between recruiting-only and recruiting + returning production models (left). Home win rate by returning production differential (right).
               </figcaption>
             </figure>
@@ -523,7 +524,7 @@ export default function RecruitingModelPage() {
                   This project opens up a larger question I want to explore: how
                   much do different departments within a college football program
                   contribute to on-field success? Coaching efficiency, strength
-                  and conditioning, NIL investment, portal strategy — there are a
+                  and conditioning, NIL investment, portal strategy. There are a
                   lot of variables left to evaluate. I am curious to see what
                   other questions come up as I dig deeper into what actually
                   separates good programs from elite ones.
@@ -572,7 +573,7 @@ export default function RecruitingModelPage() {
         className="text-center py-6 text-xs"
         style={{
           backgroundColor: "var(--navy)",
-          color: "rgba(255,255,255,0.3)",
+          color: "rgba(255,255,255,0.5)",
         }}
       >
         © {new Date().getFullYear()} Marcos Cisneros · Notre Dame &apos;27

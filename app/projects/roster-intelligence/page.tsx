@@ -6,7 +6,7 @@ function PageBadge({ label }: { label: string }) {
       className="text-xs font-bold uppercase tracking-widest px-2 py-1 rounded"
       style={{
         backgroundColor: "rgba(174,145,66,0.12)",
-        color: "var(--gold)",
+        color: "var(--gold-text)",
         border: "1px solid var(--gold)",
       }}
     >
@@ -26,7 +26,7 @@ function StatCallout({
 }) {
   return (
     <div className="border-l-4 pl-4" style={{ borderColor: "var(--gold)" }}>
-      <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-0.5">
+      <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-0.5">
         {label}
       </p>
       <p className="text-2xl font-extrabold" style={{ color: "var(--navy)" }}>
@@ -51,7 +51,7 @@ export default function RosterIntelligencePage() {
             <a
               href="/#projects"
               className="text-sm font-semibold uppercase tracking-wider transition-colors"
-              style={{ color: "rgba(255,255,255,0.45)" }}
+              style={{ color: "rgba(255,255,255,0.55)" }}
             >
               ← Back to Projects
             </a>
@@ -224,8 +224,8 @@ export default function RosterIntelligencePage() {
                     alt="Roster Depth Dashboard showing Notre Dame 2024 scholarship depth by position with health status indicators"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
-                    Figure 1: Roster Depth Dashboard — position health status and depth counts for Notre Dame, 2024.
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
+                    Figure 1: Roster Depth Dashboard, position health status and depth counts for Notre Dame, 2024.
                   </figcaption>
                 </figure>
               </div>
@@ -264,8 +264,8 @@ export default function RosterIntelligencePage() {
                     alt="Position Deep Dive showing LS roster table with portal history and headcount comparison bar chart against peer programs"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
-                    Figure 2: Position Deep Dive — player table with portal history and headcount vs. competitor programs.
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
+                    Figure 2: Position Deep Dive, player table with portal history and headcount vs. competitor programs.
                   </figcaption>
                 </figure>
               </div>
@@ -354,8 +354,8 @@ export default function RosterIntelligencePage() {
                     alt="Recruit Discovery choropleth map showing uncommitted recruit density by state with hover tooltip listing top recruits"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
-                    Figure 3: Recruit Discovery — uncommitted recruit density by state. Hovering shows the top three recruits by composite rating.
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
+                    Figure 3: Recruit Discovery, uncommitted recruit density by state. Hovering shows the top three recruits by composite rating.
                   </figcaption>
                 </figure>
               </div>
@@ -395,8 +395,8 @@ export default function RosterIntelligencePage() {
                     alt="Recruiting Class Composition chart comparing recruits signed by position across Arizona, Auburn, Air Force, and Bowling Green for 2023–2025"
                     className="w-full rounded-md border border-gray-200"
                   />
-                  <figcaption className="mt-3 text-xs text-center text-gray-400 italic">
-                    Figure 4: Recruiting Class Composition — headcount by position across selected programs, 2023–2025.
+                  <figcaption className="mt-3 text-xs text-center text-gray-500 italic">
+                    Figure 4: Recruiting Class Composition, headcount by position across selected programs, 2023–2025.
                   </figcaption>
                 </figure>
               </div>
@@ -588,7 +588,7 @@ export default function RosterIntelligencePage() {
         className="text-center py-6 text-xs"
         style={{
           backgroundColor: "var(--navy)",
-          color: "rgba(255,255,255,0.3)",
+          color: "rgba(255,255,255,0.5)",
         }}
       >
         © {new Date().getFullYear()} Marcos Cisneros · Notre Dame &apos;27
