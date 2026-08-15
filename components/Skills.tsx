@@ -10,8 +10,10 @@ const domainSkills = [
 const technicalSkills = [
   "Python",
   "C",
+  "C#",
   "React / Next.js",
   "SQL",
+  "KQL",
   "FastAPI",
   "Supabase",
   "scikit-learn",
@@ -21,6 +23,18 @@ const technicalSkills = [
   "GitHub Copilot",
   "Git",
   "Linux",
+];
+
+const cloudBackendSkills = [
+  "ASP.NET Core MVC",
+  "ASP.NET MVC 5",
+  "Azure Functions (.NET isolated worker)",
+  "Entity Framework Core",
+  "Azure Application Insights",
+  "Azure Blob Storage",
+  "Azure Storage Queues",
+  "Azure App Service",
+  "Azure DevOps",
 ];
 
 function SkillPill({ label }: { label: string }) {
@@ -45,7 +59,7 @@ export default function Skills() {
         <p className="section-label">Skills</p>
         <h2 className="section-title">What I Bring</h2>
 
-        <div className="grid md:grid-cols-2 gap-10">
+        <div className="grid md:grid-cols-3 gap-10">
           {/* Data & Analytics */}
           <div>
             <div className="flex items-center gap-2 mb-5">
@@ -83,6 +97,27 @@ export default function Skills() {
             </div>
             <div className="flex flex-wrap gap-2">
               {technicalSkills.map((s) => (
+                <SkillPill key={s} label={s} />
+              ))}
+            </div>
+          </div>
+
+          {/* Cloud & Backend */}
+          <div>
+            <div className="flex items-center gap-2 mb-5">
+              <span
+                className="w-1 h-6 rounded-full"
+                style={{ backgroundColor: "var(--gold)" }}
+              />
+              <h3
+                className="font-bold text-base uppercase tracking-wider"
+                style={{ color: "var(--navy)" }}
+              >
+                Cloud & Backend
+              </h3>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {cloudBackendSkills.map((s) => (
                 <SkillPill key={s} label={s} />
               ))}
             </div>

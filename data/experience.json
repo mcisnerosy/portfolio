@@ -1,5 +1,16 @@
 [
   {
+    "id": 4,
+    "role": "AI Builder Intern",
+    "org": "Sharp Hue",
+    "period": "Summer 2026",
+    "bullets": [
+      "Architected and deployed an AI-powered production monitoring service (Azure Functions, .NET 10 isolated worker) that queries Application Insights via KQL, classifies issue severity with a Gemini model, and alerts through SendGrid, gating the expensive model call behind a cheap deterministic triage pass to control inference cost",
+      "Shipped a customer-facing PDF invoice generator in ASP.NET Core and a compliance training module in ASP.NET MVC 5 with name-verified e-signature, admin CSV reporting, automated reminders, and Azure Blob Storage video delivery, both released behind a config-driven whitelist",
+      "Eliminated a cross-organization data exposure where a shared helper leaked other organizations' technicians into a compliance report, CSV export, and reminder emails; also traced a broadcast messaging failure to ASP.NET Core's default form limits and a staging render failure to a missing project-file registration"
+    ]
+  },
+  {
     "id": 1,
     "role": "Recruiting Intern",
     "org": "Notre Dame Football",

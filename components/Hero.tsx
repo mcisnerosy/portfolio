@@ -29,12 +29,13 @@ export default function Hero() {
               className="text-xl md:text-2xl font-semibold mb-2"
               style={{ color: "var(--gold)" }}
             >
-              Computer Scientist, Data Enthusiast
+              Software Engineer, AI Engineer
             </p>
             <p className="text-gray-300 text-base md:text-lg max-w-xl mb-8 leading-relaxed">
-              I build data pipelines, models, and tools that turn raw information
-              into actionable insight. Interested in sports analytics, data science,
-              and solving complex problems with clean code.
+              I build production software and AI-integrated systems, from
+              cloud monitoring services to full-stack applications. Interested
+              in AI engineering, backend architecture, and solving complex
+              problems with clean code.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="#projects" className="btn-primary">

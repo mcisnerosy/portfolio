@@ -1,5 +1,14 @@
 [
   {
+    "id": 6,
+    "title": "Lawn Care Management Platform",
+    "description": "Full-stack service management application for a real solo landscaping business. Implemented JWT authentication with tested CRUD across all four entities, and every data endpoint verified to reject unauthenticated requests.",
+    "tech": ["ASP.NET Core", "Entity Framework Core", "PostgreSQL", "React"],
+    "caseStudy": false,
+    "badge": "In Development",
+    "status": "In Development, 2026"
+  },
+  {
     "id": 1,
     "title": "College Football Recruiting vs. Wins Analyzer",
     "description": "Statistical modeling project using 14 years of recruiting and game data across 255 FBS programs. Pulled data via cfbd API, trained logistic regression models with scikit-learn, and built an interactive Streamlit dashboard. Validated predictions against Vegas spreads.",

@@ -9,32 +9,30 @@ export default function About() {
             <h2 className="section-title">Who I Am</h2>
             <div className="space-y-4 text-gray-600 leading-relaxed text-base">
               <p>
-                I&apos;m a junior Computer Engineering student at the University
-                of Notre Dame (Class of 2027) and a{" "}
-                <span className="font-semibold text-gray-800">
-                  Questbridge Scholar
-                </span>
-                . I grew up in Springdale, AR and took my passion to South Bend.
+                I&apos;m a senior Computer Engineering student at the University
+                of Notre Dame (Class of 2027) and a Questbridge Scholar. I grew
+                up in Springdale, AR and took my passion to South Bend.
               </p>
               <p>
-                I&apos;m a computer engineer focused on data. My work spans data pipelines,
-                statistical modeling, and building tools that surface insight from
-                complex datasets. I&apos;m particularly drawn to sports analytics as a domain
-                where domain expertise and technical rigor compound each other.
+                I&apos;m a software engineer focused on building production systems
+                and AI-integrated tools, from cloud monitoring services to
+                full-stack web applications. I&apos;m particularly drawn to AI
+                engineering, where I care as much about controlling cost and
+                keeping decisions with real consequences in deterministic code
+                as I do about what the model itself can do.
               </p>
               <p>
-                As a{" "}
-                <span className="font-semibold text-gray-800">
-                  Recruiting Intern with Notre Dame Football
-                </span>
-                , I manage databases, coordinate operations, and evaluate film.
-                But my broader focus is data science: building systems and analyses
-                that help people make better decisions.
+                As a Recruiting Intern with Notre Dame Football, I manage
+                databases, coordinate operations, and evaluate film.
+                But my broader focus is software engineering: shipping systems
+                that are secure, well-tested, and built to last past the
+                first release.
               </p>
               <p>
-                Whether it&apos;s predictive models, data engineering, or analytics
-                infrastructure, I care about technical depth. Not just applying tools,
-                but understanding why they work.
+                Whether it&apos;s a monitoring pipeline, a customer-facing feature,
+                or an AI-driven workflow, I care about technical depth. Not just
+                wiring tools together, but understanding the tradeoffs well
+                enough to know when something will break.
               </p>
             </div>
           </div>
