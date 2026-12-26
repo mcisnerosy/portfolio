@@ -14,9 +14,9 @@
   },
   {
     "id": "sensor",
-    "title": "Soccer impact sensor",
+    "title": "Wearable impact sensor",
     "period": "Fall 2026, senior capstone, team of 4",
-    "description": "A wearable that sits behind a shin guard, detects contact with the ball, and streams the data over Bluetooth to a live dashboard. I worked on the ESP32-S3 firmware, helped solder the boards, and designed the 3D-printed case.",
+    "description": "A wearable that detects impacts with a 6-axis motion sensor and streams the data over Bluetooth to a live dashboard. I co-wrote the ESP32-S3 firmware, helped solder the boards, and designed the 3D-printed case.",
     "tech": "C++, ESP32-S3, Bluetooth Low Energy, motion sensor and GPS, Onshape",
     "links": [],
     "clip": {
@@ -24,6 +24,40 @@
       "width": 1120,
       "height": 630
     }
+  },
+  {
+    "id": "graflix",
+    "title": "graflix",
+    "period": "Fall 2026, team project",
+    "description": "A social app for movies. I designed the database schema, then worked with the team to build reviews, friends, recommendations, and a daily quiz.",
+    "tech": "MySQL, Python, Flask",
+    "links": [],
+    "clip": {
+      "label": "Adding a review for a recommended movie",
+      "width": 1120,
+      "height": 630
+    }
+  },
+  {
+    "id": "chip",
+    "title": "Custom video game chip",
+    "period": "Fall 2025",
+    "description": "A monster-chasing game built as a digital chip in TSMC 180nm. I wrote the RTL and took it through synthesis, layout, timing, and power checks, passing the tapeout checks.",
+    "tech": "SystemVerilog, Cadence Xcelium, Genus, Innovus, Virtuoso",
+    "links": []
+  },
+  {
+    "id": "expected-points",
+    "title": "Outcome prediction model",
+    "period": "Summer 2026",
+    "description": "Predicts the next scoring outcome from 149,000+ NFL play records, then compares decisions by expected value. Checking it against a public model exposed a flaw in how I defined the outcome.",
+    "tech": "Python, XGBoost, scikit-learn, pandas",
+    "links": [
+      {
+        "label": "Code and write-up on GitHub",
+        "href": "https://github.com/mcisnerosy/nfl-ep-model"
+      }
+    ]
   },
   {
     "id": "roster",
@@ -39,40 +73,6 @@
     ],
     "clip": {
       "label": "Switching teams shows how deep each roster is by position",
-      "width": 1120,
-      "height": 630
-    }
-  },
-  {
-    "id": "chip",
-    "title": "Chip design project",
-    "period": "Fall 2025, Digital Integrated Circuits",
-    "description": "Designed a monster-chasing game as a digital chip in TSMC 180nm and took it through synthesis, layout, timing, and power checks, passing the course's tapeout tests.",
-    "tech": "SystemVerilog, Cadence Xcelium, Genus, Innovus, Virtuoso",
-    "links": []
-  },
-  {
-    "id": "expected-points",
-    "title": "NFL expected points model",
-    "period": "Summer 2026",
-    "description": "Predicts how many points a drive is worth from any spot on the field, built from 149,000+ raw plays, and uses that to compare going for it, punting, or kicking on fourth down. Checking it against nflfastR exposed a flaw in how I defined the outcome.",
-    "tech": "Python, XGBoost, scikit-learn, pandas",
-    "links": [
-      {
-        "label": "Code and write-up on GitHub",
-        "href": "https://github.com/mcisnerosy/nfl-ep-model"
-      }
-    ]
-  },
-  {
-    "id": "graflix",
-    "title": "graflix",
-    "period": "Fall 2026, Database Concepts team project",
-    "description": "A social app for movies. I designed the database schema, then worked with the team to build reviews, friends, recommendations, and a daily quiz.",
-    "tech": "MySQL, Python, Flask",
-    "links": [],
-    "clip": {
-      "label": "Adding a review for a recommended movie",
       "width": 1120,
       "height": 630
     }

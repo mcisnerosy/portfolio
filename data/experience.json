@@ -7,7 +7,8 @@
     "bullets": [
       "Built and deployed a monitoring service (C#, Azure Functions) that pulls production errors from Application Insights, rates their severity with a Gemini model, and sends email alerts. A rules-based check runs first to keep model costs down.",
       "Shipped a customer-facing PDF invoice generator and a compliance training module with e‑signatures, CSV reports, and automatic reminders (ASP.NET Core and MVC 5).",
-      "Found and fixed a bug that put other organizations' technicians into a client's compliance report, CSV export, and reminder emails."
+      "Found and fixed a bug that put other organizations' technicians into a client's compliance report, CSV export, and reminder emails.",
+      "Debugged a broadcast messaging failure and traced it to default form limits in ASP.NET Core."
     ]
   },
   {
@@ -16,8 +17,8 @@
     "place": "Notre Dame, IN",
     "period": "Fall 2023 to present",
     "bullets": [
-      "Maintain the databases that track attendance, transcripts, and performance for 30+ active prospects.",
-      "Review film each week and host recruits and their families on official visits."
+      "Maintained databases tracking attendance, academic records, and performance data for 30+ active prospects.",
+      "Contributed to research analyzing historical roster data from past championship teams."
     ]
   },
   {

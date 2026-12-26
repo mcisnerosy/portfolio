@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import profile from "@/data/profile.json";
 
 const sections = ["experience", "projects", "skills", "education"];
@@ -9,15 +9,17 @@ const sections = ["experience", "projects", "skills", "education"];
 // Stays at the top of the page and marks the section you are in
 export default function Nav() {
   const [current, setCurrent] = useState("");
+  const clicked = useRef("");
 
   useEffect(() => {
     function update() {
       const found = sections.map((id) => document.getElementById(id)).filter((el) => el !== null);
       if (!found.length) return;
-      // the last section is short, so reaching the bottom counts as being in it
+      // the last sections are short, so at the bottom use the one that was clicked, or else the last one
       const isAtBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
       const passed = found.filter((el) => el.getBoundingClientRect().top <= window.innerHeight * 0.35);
-      setCurrent((isAtBottom ? found.at(-1) : passed.at(-1))?.id ?? "");
+      const target = found.find((el) => el.id === clicked.current && el.getBoundingClientRect().top >= 0);
+      setCurrent((isAtBottom ? target ?? found.at(-1) : passed.at(-1))?.id ?? "");
     }
 
     update();
@@ -37,7 +39,15 @@ export default function Nav() {
         <ul>
           {sections.map((id) => (
             <li key={id}>
-              <Link href={`/#${id}`} aria-current={current === id ? "location" : undefined}>
+              <Link
+                href={`/#${id}`}
+                aria-current={current === id ? "location" : undefined}
+                onClick={() => {
+                  clicked.current = id;
+                  // when the page is already at the bottom, nothing scrolls to trigger the update
+                  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) setCurrent(id);
+                }}
+              >
                 {id[0].toUpperCase() + id.slice(1)}
               </Link>
             </li>
