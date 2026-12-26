@@ -17,6 +17,8 @@ export const metadata: Metadata = {
     description,
     type: "website",
   },
+  // big image instead of a small thumbnail; the image itself is opengraph-image.png
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
