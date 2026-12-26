@@ -1,63 +1,98 @@
 [
   {
-    "id": 6,
-    "title": "Lawn Care Management Platform",
-    "description": "Full-stack service management application for a real solo landscaping business. Implemented JWT authentication with tested CRUD across all four entities, and every data endpoint verified to reject unauthenticated requests.",
-    "tech": ["ASP.NET Core", "Entity Framework Core", "PostgreSQL", "React"],
-    "caseStudy": false,
-    "badge": "In Development",
-    "status": "In Development, 2026"
+    "id": "lawn",
+    "title": "Lawn care business app",
+    "period": "2026, in development",
+    "description": "A web app for a solo landscaper to run clients, properties, jobs, and payments, in Spanish and English. This semester I added a client portal where customers request visits from a calendar. Database locks stop two people from booking the last open spot, and clients' contact details are stored encrypted.",
+    "tech": "C#, ASP.NET Core, Entity Framework Core, PostgreSQL, React, TypeScript",
+    "links": [],
+    "clip": {
+      "label": "A customer picks a day and time and requests a visit",
+      "width": 1120,
+      "height": 700
+    }
   },
   {
-    "id": 1,
-    "title": "College Football Recruiting vs. Wins Analyzer",
-    "description": "Statistical modeling project using 14 years of recruiting and game data across 255 FBS programs. Pulled data via cfbd API, trained logistic regression models with scikit-learn, and built an interactive Streamlit dashboard. Validated predictions against Vegas spreads.",
-    "tech": ["Python", "Pandas", "scikit-learn", "cfbd API", "Streamlit"],
-    "link": "/projects/recruiting-model",
-    "github": "https://github.com/mcisnerosy/recruiting-class-analyzer",
-    "demo": "https://recruiting-class-analyzer-lkeemy72oemz9iusy36uax.streamlit.app/",
-    "caseStudy": true,
-    "status": "AUC 0.70, 64.2% accuracy, validated against Vegas spreads"
+    "id": "sensor",
+    "title": "Soccer impact sensor",
+    "period": "Fall 2026, senior capstone, team of 4",
+    "description": "A wearable that sits behind a shin guard, detects contact with the ball, and streams the data over Bluetooth to a live dashboard. I worked on the ESP32-S3 firmware, helped solder the boards, and designed the 3D-printed case.",
+    "tech": "C++, ESP32-S3, Bluetooth Low Energy, motion sensor and GPS, Onshape",
+    "links": [],
+    "clip": {
+      "label": "The dashboard picks up a kick during a field test",
+      "width": 1120,
+      "height": 630
+    }
   },
   {
-    "id": 4,
-    "title": "CFB Roster Intelligence Tool",
-    "description": "A live web app that tracks roster depth, surfaces recruiting gaps, explores the national recruit pool, and benchmarks recruiting strategy across all 134 FBS programs. Pulls real-time data from the CFBD API, processes it with pandas, and renders four analytical pages through a Streamlit interface deployed on Streamlit Cloud.",
-    "tech": ["Python", "Streamlit", "Plotly", "pandas", "CFBD API"],
-    "link": "/projects/roster-intelligence",
-    "github": "https://github.com/mcisnerosy/roster-intelligence-tool",
-    "demo": "https://roster-intelligence-tool.streamlit.app/",
-    "caseStudy": false,
-    "badge": "Tool",
-    "linkLabel": "View Tool →",
-    "status": "Live tool covering all 134 FBS programs"
+    "id": "roster",
+    "title": "College football roster tool",
+    "period": "Summer 2026",
+    "description": "A web app that shows where any of the 134 FBS teams is thin on its roster and which uncommitted recruits could fill the gap.",
+    "tech": "Python, Streamlit, Plotly, pandas",
+    "links": [
+      {
+        "label": "Code and write-up on GitHub",
+        "href": "https://github.com/mcisnerosy/roster-intelligence-tool"
+      }
+    ],
+    "clip": {
+      "label": "Switching teams shows how deep each roster is by position",
+      "width": 1120,
+      "height": 630
+    }
   },
   {
-    "id": 5,
-    "title": "NFL Expected Points Model",
-    "description": "A from-scratch Expected Points model built on three seasons of NFL play-by-play data. Derived the next-score outcome variable directly from raw data, trained and compared logistic regression and XGBoost classifiers, and applied the model to a fourth down go, punt, or kick decision tool. Includes a documented limitation found during validation and what would fix it.",
-    "tech": ["Python", "XGBoost", "scikit-learn", "pandas", "nfl_data_py"],
-    "link": "/projects/nfl-ep-model",
-    "github": "https://github.com/mcisnerosy/nfl-ep-model",
-    "caseStudy": true,
-    "status": "XGBoost log-loss 0.898 vs. logistic regression 0.924"
+    "id": "chip",
+    "title": "Chip design project",
+    "period": "Fall 2025, Digital Integrated Circuits",
+    "description": "Designed a monster-chasing game as a digital chip in TSMC 180nm and took it through synthesis, layout, timing, and power checks, passing the course's tapeout tests.",
+    "tech": "SystemVerilog, Cadence Xcelium, Genus, Innovus, Virtuoso",
+    "links": []
   },
   {
-    "id": 2,
-    "title": "Housing Prices Data Analysis",
-    "description": "Data engineering and analysis of 50,000+ housing records using Pandas, including automated data-cleaning pipelines. Published findings as an interactive HTML dashboard on GitHub. End-to-end workflow from raw data to insight.",
-    "tech": ["Python", "Pandas", "Matplotlib", "Data Pipelines"],
-    "link": "https://github.com/mcisnerosy/housing-prices-analysis",
-    "caseStudy": false,
-    "status": "Spring 2024"
+    "id": "expected-points",
+    "title": "NFL expected points model",
+    "period": "Summer 2026",
+    "description": "Predicts how many points a drive is worth from any spot on the field, built from 149,000+ raw plays, and uses that to compare going for it, punting, or kicking on fourth down. Checking it against nflfastR exposed a flaw in how I defined the outcome.",
+    "tech": "Python, XGBoost, scikit-learn, pandas",
+    "links": [
+      {
+        "label": "Code and write-up on GitHub",
+        "href": "https://github.com/mcisnerosy/nfl-ep-model"
+      }
+    ]
   },
   {
-    "id": 3,
-    "title": "Football Player Stats Database",
-    "description": "Built a C program managing offensive and defensive player databases with position-specific stat tracking and automatic calculation of derived metrics including passer rating, completion percentage, and yards per carry.",
-    "tech": ["C", "Data Structures"],
-    "link": "https://github.com/mcisnerosy/football-player-stats",
-    "caseStudy": false,
-    "status": "Fall 2024"
+    "id": "graflix",
+    "title": "graflix",
+    "period": "Fall 2026, Database Concepts team project",
+    "description": "A social app for movies. I designed the database schema, then worked with the team to build reviews, friends, recommendations, and a daily quiz.",
+    "tech": "MySQL, Python, Flask",
+    "links": [],
+    "clip": {
+      "label": "Adding a review for a recommended movie",
+      "width": 1120,
+      "height": 630
+    }
+  },
+  {
+    "id": "recruiting",
+    "title": "Does recruiting predict wins?",
+    "period": "Spring 2026",
+    "description": "Tested 14 years of recruiting rankings against game results for 255 programs. The model picked 64% of games correctly, against 71% for the Vegas favorite.",
+    "tech": "Python, scikit-learn, pandas, Streamlit",
+    "links": [
+      {
+        "label": "Code and write-up on GitHub",
+        "href": "https://github.com/mcisnerosy/recruiting-class-analyzer"
+      }
+    ],
+    "clip": {
+      "label": "Picking two teams predicts each one's chance to win",
+      "width": 1120,
+      "height": 630
+    }
   }
 ]

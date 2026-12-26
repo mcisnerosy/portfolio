@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
+import { Familjen_Grotesk } from "next/font/google";
 import "./globals.css";
 
+// Open Font License, served from our own domain by next/font
+const familjen = Familjen_Grotesk({ subsets: ["latin"], variable: "--font-familjen" });
+
+const description =
+  "Computer Engineering senior at Notre Dame, graduating May 2027. Software, data, and hardware projects, experience, and resume.";
+
 export const metadata: Metadata = {
-  title: "Marcos Cisneros, Football Operations & Engineering",
-  description:
-    "Junior Computer Engineering student at Notre Dame and Football Recruiting Intern. Building at the intersection of football intelligence and technology.",
+  metadataBase: new URL("https://marcoscisneros.vercel.app"),
+  title: "Marcos Cisneros, Computer Engineering at Notre Dame",
+  description,
   openGraph: {
-    title: "Marcos Cisneros",
-    description: "Football Operations meets Engineering",
+    title: "Marcos Cisneros, Computer Engineering at Notre Dame",
+    description,
     type: "website",
   },
 };
@@ -18,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={familjen.variable}>
       <body>{children}</body>
     </html>
   );

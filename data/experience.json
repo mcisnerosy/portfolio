@@ -1,33 +1,32 @@
 [
   {
-    "id": 4,
     "role": "AI Builder Intern",
     "org": "Sharp Hue",
+    "place": "Fayetteville, AR",
     "period": "Summer 2026",
     "bullets": [
-      "Architected and deployed an AI-powered production monitoring service (Azure Functions, .NET 10 isolated worker) that queries Application Insights via KQL, classifies issue severity with a Gemini model, and alerts through SendGrid, gating the expensive model call behind a cheap deterministic triage pass to control inference cost",
-      "Shipped a customer-facing PDF invoice generator in ASP.NET Core and a compliance training module in ASP.NET MVC 5 with name-verified e-signature, admin CSV reporting, automated reminders, and Azure Blob Storage video delivery, both released behind a config-driven whitelist",
-      "Eliminated a cross-organization data exposure where a shared helper leaked other organizations' technicians into a compliance report, CSV export, and reminder emails; also traced a broadcast messaging failure to ASP.NET Core's default form limits and a staging render failure to a missing project-file registration"
+      "Built and deployed a monitoring service (C#, Azure Functions) that pulls production errors from Application Insights, rates their severity with a Gemini model, and sends email alerts. A rules-based check runs first to keep model costs down.",
+      "Shipped a customer-facing PDF invoice generator and a compliance training module with e‑signatures, CSV reports, and automatic reminders (ASP.NET Core and MVC 5).",
+      "Found and fixed a bug that put other organizations' technicians into a client's compliance report, CSV export, and reminder emails."
     ]
   },
   {
-    "id": 1,
     "role": "Recruiting Intern",
     "org": "Notre Dame Football",
-    "period": "Fall 2023 – Present",
+    "place": "Notre Dame, IN",
+    "period": "Fall 2023 to present",
     "bullets": [
-      "Hosted 4 and 5 star recruits and their families across game days, spring practices, and official visits, representing Notre Dame at a consistently high standard throughout multi-day visit weekends",
-      "Coordinated logistics for official visit weekends and game day operations, managing prospect databases in Google Sheets tracking attendance, transcripts, and performance data",
-      "Watched and clipped game film on Hudl across multiple position groups each week, picking the best clips to pass along to recruiting staff evaluating prospects for Notre Dame's top-10 recruiting classes"
+      "Maintain the databases that track attendance, transcripts, and performance for 30+ active prospects.",
+      "Review film each week and host recruits and their families on official visits."
     ]
   },
   {
-    "id": 2,
     "role": "IT Technician Intern",
     "org": "Quadrivium Inc.",
+    "place": "Springdale, AR",
     "period": "Summer 2023",
     "bullets": [
-      "Maintained asset management records for 50-100 legacy devices, correcting initialization and decommission data to improve inventory accuracy across multiple client businesses"
+      "Corrected asset records for 50 to 100 legacy devices across several client businesses."
     ]
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "skills": [
+    { "label": "Languages", "value": "C#, Python, SQL, TypeScript, JavaScript, C, C++, KQL, R, Java, SystemVerilog, MATLAB" },
+    { "label": "Web and backend", "value": "ASP.NET Core, Entity Framework Core, React, Next.js, Flask, FastAPI, PostgreSQL, MySQL" },
+    { "label": "Cloud", "value": "Azure Functions, Application Insights, Blob Storage, Storage Queues, Azure DevOps" },
+    { "label": "Data and AI", "value": "scikit-learn, XGBoost, pandas, NumPy, Plotly, Streamlit, Gemini API, Claude API" },
+    { "label": "Hardware", "value": "ESP32, Bluetooth Low Energy, soldering, Cadence tools, Onshape, SOLIDWORKS" },
+    { "label": "Everyday tools", "value": "Git, Linux, GitHub Copilot" }
+  ],
+  "coursework": "Data Structures, Operating System Principles, Computer Architecture, Systems Programming, Programming Paradigms, Database Concepts, Introduction to Artificial Intelligence, Digital Integrated Circuits, Logic Design, Electric Circuits, Probability & Statistics",
+  "awards": "QuestBridge Scholar, LULAC Scholar, Springdale High School valedictorian",
+  "activities": "Society of Hispanic Professional Engineers (since 2023), Transformation Leaders Program (since 2023), ColorStack (since 2025)"
+}

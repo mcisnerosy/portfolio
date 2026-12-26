@@ -1,0 +1,27 @@
+{
+  "name": "Marcos Cisneros",
+  "summary": "I'm a Computer Engineering senior at Notre Dame. I build web apps, AI tools, and hardware. Last summer I deployed an AI monitoring service at Sharp Hue.",
+  "email": "mcisneros0805@gmail.com",
+  "phone": "479-318-7455",
+  "linkedin": "https://www.linkedin.com/in/marcos-cisneros-33b836257/",
+  "github": "https://github.com/mcisnerosy",
+  "resume": "/resume.pdf",
+  "facts": [
+    {
+      "label": "Looking for",
+      "value": "Full-time software, data, or hardware roles"
+    },
+    {
+      "label": "Graduating",
+      "value": "May 2027"
+    },
+    {
+      "label": "Work most in",
+      "value": "C#/.NET, Python, SQL, React, Azure"
+    },
+    {
+      "label": "Speak",
+      "value": "English and Spanish, both fluent"
+    }
+  ]
+}
