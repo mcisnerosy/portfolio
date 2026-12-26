@@ -1,11 +1,16 @@
 [
   {
     "id": "lawn",
-    "title": "Lawn care business app",
-    "period": "2026, in development",
-    "description": "A web app for a solo landscaper to run clients, properties, jobs, and payments, in Spanish and English. This semester I added a client portal where customers request visits from a calendar. Database locks stop two people from booking the last open spot, and clients' contact details are stored encrypted.",
-    "tech": "C#, ASP.NET Core, Entity Framework Core, PostgreSQL, React, TypeScript",
-    "links": [],
+    "title": "Cisneros Landscaping",
+    "period": "Fall 2026, full stack web app",
+    "description": "A web app for my family's lawn care business to manage clients, scheduling, and payments, with a client portal in Spanish and English. Database locks prevent double bookings, tested with 10 simultaneous requests for the last open spot. Contact details are encrypted, and 97 automated tests run on every pull request.",
+    "tech": "C#, ASP.NET Core, PostgreSQL, React, TypeScript, Docker, GitHub Actions",
+    "links": [
+      {
+        "label": "Code on GitHub",
+        "href": "https://github.com/mcisnerosy/lawncare-app"
+      }
+    ],
     "clip": {
       "label": "A customer picks a day and time and requests a visit",
       "width": 1120,
